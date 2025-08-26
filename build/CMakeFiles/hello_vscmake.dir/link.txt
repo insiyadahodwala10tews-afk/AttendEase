@@ -1,0 +1,1 @@
+/usr/bin/c++ -Xlinker --dependency-file=CMakeFiles/hello_vscmake.dir/link.d CMakeFiles/hello_vscmake.dir/src/main.cpp.o -o hello_vscmake

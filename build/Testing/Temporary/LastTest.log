@@ -1,0 +1,19 @@
+Start testing: Aug 26 07:28 UTC
+----------------------------------------------------------
+1/1 Testing: run_hello
+1/1 Test: run_hello
+Command: "/workspace/build/hello_vscmake"
+Directory: /workspace/build
+"run_hello" start time: Aug 26 07:28 UTC
+Output:
+----------------------------------------------------------
+Hello from Visual Studio + CMake project!
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"run_hello" end time: Aug 26 07:28 UTC
+"run_hello" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 26 07:28 UTC
